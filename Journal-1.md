@@ -1,11 +1,19 @@
 ## January 13th 2021
 
+## Procedure
 ### Docker Setup 
-* Downloaded docker from the BCB420 link 
-* Open Terminal on local machine 
-* ran the following command 
+1. submit issue to be admitted to the bcb420 github organization 
+2. Set up Wiki on assigned repository
+3. Add links for wiki and repo to the Student Wiki Page
+4. Download and install Docker through link provided through BCB420 coursepage 
+5. create new image and container using command: 
 
 > `docker run -e PASSWORD=changeit --rm -v${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2021`
 
-* navigated to `localhost:8787`
-* observed RStudio and the process of making notebooks 
+## Results 
+* when running command outlined through Terminal on local machine, no issues in process. Had to first allocate sufficient space for all components to be downloaded, but no runtime or structural errors 
+* observed that through the link localhost:8787, RStudio was able to run correctly 
+
+## Conclusions 
+* Docker is running correctly on my local machine
+* Will be able to continuously update coursework through journals on Student Wiki
