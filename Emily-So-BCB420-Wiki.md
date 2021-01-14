@@ -1,1 +1,0 @@
-This is the wiki of Emily So for BCB420,a place for all my journal entries
