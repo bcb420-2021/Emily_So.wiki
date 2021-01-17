@@ -1,5 +1,7 @@
 ## Table of Contents
 
+This is the wiki of Emily So, to keep journal entries.
+
 > User Information 
 
 > Tasks for General course and R Refreshers
@@ -12,7 +14,6 @@
 
 > Insights
 
-This is the wiki of Emily So, to keep journal entries.
 
 ### User Information
 
