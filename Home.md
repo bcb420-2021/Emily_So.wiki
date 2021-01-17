@@ -35,6 +35,6 @@ email: emily.so@mail.utoronto.ca
 
 ### Insights
 
-[Insights]()
+[Insights](https://github.com/bcb420-2021/Emily_So/wiki/insights)
 
 [[Category:BCB420_2021]]
