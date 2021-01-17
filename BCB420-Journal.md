@@ -1,12 +1,3 @@
-## Table of Contents
-> Account Set up 
-
-> General course and R Refresher 
-
-> > Basic Course Prep 
-
-> > R Refresher 
-
 
 ### Links for Course Journal Entries 
 
