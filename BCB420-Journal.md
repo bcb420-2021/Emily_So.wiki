@@ -1,4 +1,3 @@
-_TOC_
 # 1.1 Account Set Up 
 ## Objective 
 To Correctly Install Docker and set up image/container on local machine 
