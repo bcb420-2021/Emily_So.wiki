@@ -1,4 +1,12 @@
+_TOC_
 # 1.1 Account Set Up 
+## Objective 
+To Correctly Install Docker and set up image/container on local machine 
+## Time Duration
+
+Estimate: 30 minutes 
+
+Actual Duration: 1 hour
 ## Procedure
 ### Docker Setup 
 1. submit issue to be admitted to the bcb420 github organization 
