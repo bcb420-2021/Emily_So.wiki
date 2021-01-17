@@ -10,6 +10,7 @@ Program of Study: Bioinformatics and Computational Biology
 
 email: emily.so@mail.utoronto.ca
 
+[Basic Course Prep ](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
 
 [BCB420 Journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
 
