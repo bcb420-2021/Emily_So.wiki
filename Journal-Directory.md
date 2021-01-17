@@ -14,4 +14,5 @@
 
 **Tasks for General course and R Refreshers:**
 
+[Basic Course Prep ](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
 
