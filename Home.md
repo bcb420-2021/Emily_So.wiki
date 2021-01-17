@@ -1,3 +1,3 @@
 This is the wiki of Emily So, to keep journal entries:
 
-[[User:/BCB420_Journal]]
+[BCB420 Journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
