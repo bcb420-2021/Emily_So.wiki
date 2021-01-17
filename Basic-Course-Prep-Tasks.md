@@ -31,6 +31,6 @@ The task was executed on the main page:
 
 [User Page](https://github.com/bcb420-2021/Emily_So/wiki)
 
-#Task 3: Insights
+# Task 3: Insights
 
 [Insights](https://github.com/bcb420-2021/Emily_So/wiki/Insights)
