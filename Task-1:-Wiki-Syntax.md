@@ -1,6 +1,9 @@
 # Experimenting with Wiki Syntax
 
-This is Task 
+**Basic Text Formatting**
+
+***
+
 **bold text**
 
 _italics_
@@ -10,3 +13,19 @@ _italics_
 1. numbered list 
 
 `code block`
+
+***
+
+**HTML syntax**
+
+***
+
+<tt> typewriter font <tt>
+
+<u> underline <u>
+
+<strike> strikeout <strike>
+
+text <sup>superscript <sup>
+
+text <sub> subscript <sub>
