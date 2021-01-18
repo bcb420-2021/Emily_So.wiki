@@ -55,3 +55,9 @@ Actual Duration: 1 hour
 ## Conclusions 
 * Docker is running correctly on my local machine
 * Will be able to continuously update coursework through journals on Student Wiki
+
+# 1.3 General Course Prep 
+
+Please refer to this link for documentation/tasks:
+
+[General Course Prep](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
