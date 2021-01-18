@@ -1,4 +1,36 @@
-# 1.1 Account Set Up 
+# 1.1 Plagiarism
+
+* a procedure in the methods section of a journal article, as you would cite it in a technical report
+
+     ``` 
+     <section of paper referencing procedure> (1)
+
+     References
+
+    1.Author, I. N. (Year). Title of the article. Title of the Journal, volume number(issue number), page numbers.
+
+* a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code 
+
+```
+#Title: <title of program/source code>
+#Author: <author(s) names>
+#Date: <date>
+#Code version: <code version>
+#Availability: <where it's located>
+
+<Cited Code>
+```
+
+* some contents from a classmate’s journal that you incorporate into your own journal
+
+     ``` 
+     <section of paper referencing Journal > (1)
+
+     References
+
+    1.<Student name>, <Journal Name> . Retrieved <date> from <journal link>.
+
+# 1.2 Account Set Up 
 ## Objective 
 To Correctly Install Docker and set up image/container on local machine 
 ## Time Duration
