@@ -1,16 +1,34 @@
 # 1.1 Plagiarism
+## Objective 
+* identify proper techniques for correct citations of material, to avoid plagiarism offences 
+## Time Estimate 
 
-* a procedure in the methods section of a journal article, as you would cite it in a technical report
+Estimated time: 10 minutes
 
+Actual Time: 30 minutes
+
+## Procedure
+Complete the following three models of citations:
+### Activity 1
+a procedure in the methods section of a journal article, as you would cite it in a technical report
+### Activity 2
+a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code
+### Activity 3
+some contents from a classmate’s journal that you incorporate into your own journal.
+# Results 
+### Activity 1
+* In-text:
      ``` 
      <section of paper referencing procedure> (1)
+* At the end of the paper:
 
-     References
+`
+1.Author, I. N. (Year). Title of the article. Title of the Journal, volume number(issue number), page numbers.
+`
 
-    1.Author, I. N. (Year). Title of the article. Title of the Journal, volume number(issue number), page numbers.
+### Activity 2
 
-* a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code 
-
+The following would be placed in the code file:
 ```
 #Title: <title of program/source code>
 #Author: <author(s) names>
@@ -21,14 +39,24 @@
 <Cited Code>
 ```
 
-* some contents from a classmate’s journal that you incorporate into your own journal
+### Activity 3
+Within my journal:
 
-     ``` 
+     
      <section of paper referencing Journal > (1)
 
-     References
+At the end of the journal, under the References section:
+
 
     1.<Student name>, <Journal Name> . Retrieved <date> from <journal link>.
+
+## Results 
+
+During this section, I learned how to correctly cite information from various different sources, which will be incredibly beneficial as I progress through the course and will ensure I can avoid plagiarism.
+
+## Conclusion
+
+Plagiarism, now with learning being entirely virtual, has become more apparent and it is important for one to educate themselves on proper citation standards. 
 
 # 1.2 Account Set Up 
 ## Objective 
@@ -61,3 +89,8 @@ Actual Duration: 1 hour
 Please refer to this link for documentation/tasks:
 
 [General Course Prep](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
+
+# References 
+
+1. Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Retrieved January 18, 2021, from https://bcb420-2021.github.io/General_course_prep/wiki.html#overview
+
