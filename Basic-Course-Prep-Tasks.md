@@ -54,7 +54,7 @@ This task was executed on the main page:
 
 [User Page](https://github.com/bcb420-2021/Emily_So/wiki)
 
-## Results 
+## Conclusions 
 
 During this review I learned how to use Wiki Syntax, what namespaces are and their importance and how to organize my course journal moving forward.  
 
@@ -64,6 +64,30 @@ During this review I learned how to use Wiki Syntax, what namespaces are and the
 
 # 1.3 Plagiarism: 
 Plagiarism was documented in the [main course journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
+
+# 1.4 Technical Questions  
+
+## Objective
+* discuss strategies for asking technical questions
+
+## Time Duration 
+Estimated: 30 minutes
+Actual: 60 minutes
+
+## Procedure: 
+### Read the 3 outlined documents:
+* the R Help Mailing list posting guide
+* How to create a Minimal, Complete, and Verifiable example via stackoverflow
+* How to Ask Questions the Smart Way for the technical minded,
+
+## Results 
+* The R Help Mailing list outlined  how to the most out of the R mailing lists, and to avoid embarrassment. Topics included what to do when you believe you've found a bug, responding to other posts and steps to take before making a post yourself. 
+* The second article provided guidance on these aspects of writing a minimal, reproducible example. This describes that when asking a question, people will be better able to provide help if you provide code that they can easily understand and use to reproduce the problem.
+* The third article outlined what it means to ask questions the "smart way". Topics included choosing the correct forum, making your question as specific and relevant as possible and formatting your question to make it easy to reply. 
+## Conclusions 
+
+During this review I learned the basis of technical questions courtesy, such as making minimal, reproducible exmaples, asking questions the smart way and participating in mailing lists respectfully. 
+
 
 # References 
 
