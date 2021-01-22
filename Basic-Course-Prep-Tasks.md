@@ -58,9 +58,12 @@ This task was executed on the main page:
 
 During this review I learned how to use Wiki Syntax, what namespaces are and their importance and how to organize my course journal moving forward.  
 
-# Task 3: Insights
+# 1.2: Insights
 
 [Insights](https://github.com/bcb420-2021/Emily_So/wiki/Insights)
+
+# 1.3 Plagiarism: 
+Plagiarism was documented in the [main course journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
 
 # References 
 
