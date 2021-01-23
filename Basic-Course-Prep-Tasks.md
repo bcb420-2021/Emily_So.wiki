@@ -132,7 +132,9 @@ hosts ISMB - the world's largest bioinformatics conference.
 in a particular field.
 ### Activity 2
 * Current database volume is Volume 49 and the web service volume is Volume 48 
-* The database I chose to investigate was CancerImmunityQTL<sup>2<sup>. In this database, users can In CancerImmunityQTL, users can browse or search immunQTLs across different cancer types, immunQTLs associated with patient survival across different cancer types and immunQTLs in GWAS linkage disequilibrium (LD) regions across different cancer types;
+* The database I chose to investigate was CancerImmunityQTL<sup>2<sup>.
+
+  * In this database, users can In CancerImmunityQTL, users can browse or search immunQTLs across different cancer types, immunQTLs associated with patient survival across different cancer types and immunQTLs in GWAS linkage disequilibrium (LD) regions across different cancer types;
 ### Activity 3
 * Biostars: On this forum, I found a post titled "The Biostar Handbook". This was an online resource made to deliver simple, concise, and relevant information for those looking to understand the field of bioinformatics as a data science. I found this super interesting as I would have appreciated a resource like this when I started in Bioinformatics 
 * Bioinformatics subreddit: On this forum, I found a post of a user inquring how long it took to find a job after graduating from bioinformatics. I found this incredibly useful, as the interdisciplinary nature of bioinformatics can make it difficult to get an industry job and its important to be informed for post-undergraduate life 
