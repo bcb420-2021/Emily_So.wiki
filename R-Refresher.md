@@ -1,3 +1,6 @@
+> 1.1 Installing R
+> 1.2 Setting up to work with R
+> 1.3 Getting help for R
 # 1.1 Installing R 
 ## Objective
 * install R and R Studio on your own computer; and
@@ -87,3 +90,5 @@ Actual time: 40 minutes
 ## Conclusions 
 
 This section taught me how to set up an R project using version control, how to set the correct working director, how to access the .Rproject file and how to work with global environments
+
+# 1.3 Getting help for R 
