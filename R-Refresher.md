@@ -37,3 +37,53 @@ Various commands in RStudio were outlined in [this R notebook](https://github.co
 
 ## Conclusions 
 in this section, I installed R and R Studio on your own computer and through docker with no faults. I was also introduced to the concept of "packages" and ran example commands through the RStudio console. 
+
+# 1.2 Setting up to work with R
+## Objective
+* introduce R projects;
+* start working with git version control via RStudio;
+* discuss the history mechanism and why not to use it;
+* mention .Rprofile to customize startup behaviour; and
+* teach you to define the Working Directory of an R session.
+## Time Duration 
+
+Expected time: 20 minutes 
+
+Actual time: 40 minutes 
+## Procedure: 
+### Activity 1
+* install git on your computer.
+* open RStudo
+* Select File  NewProject → Version Control → Git
+* Enter https://github.com/hyginn/R_Exercise-BasicSetup as the Repository URL.
+* Type a character, the Project directory name field should then autofill to read R_Exercise-BasicSetup
+* Click on Browse... to find your Course Folder and open
+* Click Create Project; the project files should be downloaded and the console should prompt you to type init() to begin.
+* Type init() into the console pane.
+* An R script should load.
+* Explore the script and follow its instructions.
+### Activity 2
+* Figure out the path to its parent directory - i.e. the course- or workshop directory you created at the beginning.
+* Use setwd("") to set the Working Directory to the Course Folder.
+* Confirm that this has worked by typing getwd() and list.files().
+* The Working Directory functions can also be accessed through the Menu, under Misc.
+
+## Results 
+### Activity 1
+ The script retrieved from the BCB420 Github summarized the following, also by providing examples :
+* Typing code
+* Editing code in the Console, using the arrow keys
+* Retrieving code via the History tab
+* Selecting code in the Script Pane and executing it with Cmd-Enter
+  * e.g. executing `cat("\n  /\\_/\\\n ( o.o )\n  > ^ <\n\n")` with Cmd-Enter shows a picture of a cat in the console 
+* analyzing R expressions by selecting and executing parts
+* Setting the Working Directory
+* Editing code in the script and saving the change
+* Quitting RStudio and restarting a recent project.
+* Some amazingly useful typing and selecting shortcuts
+  * e.g. Typing a newline inside a comment automatically prefixes the line with a comment character.
+### Activity 2
+ After starting RStudio on docker, running the command `setwd("")`, the command `getwd()` returns the output `/home/rstudio/projects/Documents/FourthYear/BCB420`
+## Conclusions 
+
+This section taught me how to set up an R project using version control, how to set the correct working director, how to access the .Rproject file and how to work with global environments
