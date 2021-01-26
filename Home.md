@@ -29,7 +29,7 @@ email: emily.so@mail.utoronto.ca
 
 [Basic Course Prep ](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
 
-
+[R Basics ](https://github.com/bcb420-2021/Emily_So/wiki/R-Refresher)
 ### Course Journal
 
 [BCB420 Journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
