@@ -10,6 +10,7 @@ This is the wiki of Emily So, to keep journal entries.
 
 > > R Basics 
 
+> > Bioinformatics Basics
 > Course Journal 
 
 > Insights
