@@ -10,6 +10,15 @@
 
 > 1.6 Data Frames 
 
+> 1.7 Lists 
+
+> 1.8 Subsetting and filtering 
+
+> 1.9 Control Structures 
+
+> 1.10 Functions 
+
+> 1.11  R Plots 
 # 1.1 Installing R 
 ## Objective
 * install R and R Studio on your own computer; and
@@ -456,7 +465,7 @@ How does this work? What numbers are we adding here and why does the result end 
 
 The function `objectInfo(x)` returns the contents of the object, its structure, including its type, its mode, typeof,and class. 
 
-###Activity 2
+### Activity 2
  When performing the command `( myVec <- c(myVec, myVec[length(myVec)-1] + myVec[length(myVec)]) )`, we are concatenating the original vector, plus the sum of the last two elements of the original vector. This creates a new vector, which replaces the value of myVec with the new vector.
 
 ## Conclusions 
@@ -490,10 +499,354 @@ I first, as per the instructions, loaded plasmidData.tsv into a dataframe
 Make column 1 the rownames 
 ```
 rownames(plasmidData) <- plasmidData[ , 1]  
+```
 
+```
+> rownames(plasmidData)
+[1] "1" "2" "3"
+> plasmidData[ , 2]        
+[1] 2686 4361 4245
+```
+### Activity 2
+The following command changed the name of the new row to "pMAL-p5x"
+```
+rownames(plasmidData)[4] <- "pMAL-p5x"
+```
+## Conclusions 
+This section introduced dataframes and introduced basic operations to add, delete and modify elements. 
+
+# 1.7 Lists 
+## Objective
+* introduce R lists;
+* cover a number of basic operations.
+
+## Time Duration 
+Expected Time: 10 minutes 
+
+Actual Time: 15 minutes 
+## Procedure: 
+### Activity 1
+Load the R-Exercise_BasicSetup project, and perform operations on the following list:
+```
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647) )
+```
+### Activity 2
+* Create a list like with data for pACYC184 following the structure for the pUC19 example but using only size, marker and ori data:
+  * size: 4245
+  * marker: Tet, Cam
+  * ori: p15A
+* Confirm that your new list's structure looks the pUC19 one (minus "accession", and the "BanI"" element).
+* Make a new list, call it plasmidDB and assign to it the puc19 list:
+  * plasmidDB <- list()
+  * plasmidDB[["pUC19"]] <- pUC19
+* Add your pACYC184 list
+* Add a third element to plasmidDB, "pBR322" using the pBR322 data:
+  * size: 4361
+  * marker: Amp, Tet
+  * ori: ColE1
+* Then: retrieve the entire pACYC184 list
+* Retrieve all sizes from the list. Use unlist() to flatten the result. Then use min() to find the size of the smallest one. 1
+## Results 
+### Activity 1
+The following commands were executed on the described list: 
+```
+> pUC19[[1]]
+[1] 2686
+> pUC19[[2]]
+[1] "ampicillin"
+> pUC19$ori
+[1] "ColE1"
+> pUC19$BanI[2]
+[1] 408
+```
+### Activity 2
+Creation of pACYC184:
+```
+> pACYC184 <- list(size=4245,marker=c("Tet","Cam"),ori="p15A")
+> structure(pACYC184)
+$size
+[1] 4245
+
+$marker
+[1] "Tet" "Cam"
+
+$ori
+[1] "p15A"
+```
+Creation of plasmidDB:
+```
+> plasmidDB <- list()
+> plasmidDB[["puc19"]] <- pUC19
+> plasmidDB[["pACYC184"]] <- pACYC184
+> plasmidDB[["pBR322"]] <- list(size=4361,marker=c("Amp","Tet"),ori="ColE1")
+> pACYC184
+$size
+[1] 4245
+
+$marker
+[1] "Tet" "Cam"
+
+$ori
+[1] "p15A"
+> x <- unlist(lapply(plasmidDB, function(x) { return(x$size) }))
+> x
+   puc19 pACYC184   pBR322 
+    2686     4245     4361 
+> min(x)
+[1] 2686
+```
+## Conclusions 
+In this section, the list data type was introduced, as well as basic commands to add/delete elements and modify lists. 
+
+# 1.8 Subsetting and filtering 
+## Objective
+* introduce subsetting principles;
+* practice them on data;
+## Time Duration 
+Expected time: 10 minutes 
+Actual time: 15 minutes 
+## Procedure: 
+### Activity 1
+Perform commands on the plasmidData dataframe in the R-Exercise_BasicSetup project
+### Activity 2
+Work through the file subsettingPractice.R in the R-Exercise_BasicSetup project 
+## Results 
+### Activity 1
+The following commands were performed on the plasmidData dataset:
+```
+> plasmidData[1, ]
+       Name Size Marker   Ori                                         Sites
+pUC19 pUC19 2686    Amp ColE1 EcoRI, SacI, SmaI, BamHI, XbaI, PstI, HindIII
+> plasmidData[c(1, 2), ]
+         Name Size   Marker   Ori                                         Sites
+pUC19   pUC19 2686      Amp ColE1 EcoRI, SacI, SmaI, BamHI, XbaI, PstI, HindIII
+pBR322 pBR322 4361 Amp, Tet ColE1                          EcoRI, ClaI, HindIII
+> plasmidData[c(1, 2, 1, 2, 1, 2), ]
+           Name Size   Marker   Ori                                         Sites
+pUC19     pUC19 2686      Amp ColE1 EcoRI, SacI, SmaI, BamHI, XbaI, PstI, HindIII
+pBR322   pBR322 4361 Amp, Tet ColE1                          EcoRI, ClaI, HindIII
+pUC19.1   pUC19 2686      Amp ColE1 EcoRI, SacI, SmaI, BamHI, XbaI, PstI, HindIII
+pBR322.1 pBR322 4361 Amp, Tet ColE1                          EcoRI, ClaI, HindIII
+pUC19.2   pUC19 2686      Amp ColE1 EcoRI, SacI, SmaI, BamHI, XbaI, PstI, HindIII
+pBR322.2 pBR322 4361 Amp, Tet ColE1                          EcoRI, ClaI, HindIII
+> plasmidData$Name[plasmidData$Ori != "ColE1"]
+[1] "pACYC184" "pMAL-p5x" "pMAL-p5x"
+> plasmidData$Ori != "ColE1"
+[1] FALSE FALSE  TRUE  TRUE  TRUE
+```
 ###Activity 2
+The subsettingPractice.R file worked through multiple exercises in accessing certain indices in dataframes, including:
+* subsetting by index
+* using negative indices for subettings 
+* subsetting by boolean 
+* string-matching expressions for subsetting 
+* subsetting by name 
+* using $ for subsetting 
+## Conclusions 
+
+This section provided multiple exercises and alternatives to subsetting information in R dataframes.
+
+# 1.9 Control Structures
+
+## Objective
+* introduce the main control structures of R
+## Time Duration 
+
+Expected Time: 10 minutes 
+
+Actual Time: 12 minutes  
+
+## Procedure: 
+### Activity 1
+Run the below code 
+```
+?nchar
+?sample
+?substr
+?paste
+?print
+ 
+#define a string of  consonants ...
+con <- "bcdfghjklmnpqrstvwxz"
+# ... and a string of of vowels
+vow <- "aeiouy"
+ 
+for (i in 1:10) {  # ten sample passwords to choose from ...
+    pass = rep("", 14)  # make an empty character vector
+    for (j in 1:7) {    # seven consonant/vowel pairs to be created ...
+        k   <- sample(1:nchar(con), 1)  # pick a random index for consonants ...
+        ch  <- substr(con,k,k)          # ... get the corresponding character ...
+        idx <- (2*j)-1                  # ... compute the position (index) of where to put the consonant ...
+        pass[idx] <- ch                 # ...  and put it in the right spot
+ 
+        # same thing for the vowel, but coded with fewer intermediate assignments
+        # of results to variables
+        k <- sample(1:nchar(vow), 1)
+        pass[(2*j)] <- substr(vow,k,k)
+    }
+    print( paste(pass, collapse="") )  # collapse the vector in to a string and print
+}
+```
+
+### Activity 2
+
+A rocket ship has to sequence a countdown for the rocket to launch. You are starting the countdown from 3. You want to print the value of variable named txt that outputs:
+
+[1] "3" "2" "1" "0" "Lift Off!" Using what you learned above, write a while loop that gives the output above.
+## Results 
+### Activity 1
+The output of the above code is the following:
+```
+[1] "difibuvakudari"
+[1] "zecunybecopidi"
+[1] "kugujoxevysale"
+[1] "rawokiminoqini"
+[1] "suvedupivuxewu"
+[1] "harinohysevygy"
+[1] "tibufetydibixy"
+[1] "feboxatytaxaxu"
+[1] "boxuderybybowy"
+[1] "lonotyfytipusy"
+```
+
+### Activity 2
+
+This was the solution I was able to derive for the instructions: 
+```
+countdown <- 3 
+counts <- as.character(countdown)
+while (countdown > 0) {
+  countdown <- countdown - 1
+  counts <- c(counts,countdown)
+}
+counts <- c(counts,"Lift Off!")
+counts
+```
 
 ## Conclusions 
+ This section introduced conditional statements and loops, and how to implement them to solve problems. 
+
+# 1.10 Functions 
+## Objective
+* introduce the basic pattern of R functions;
+* discuss arguments and parameters;
+* show how to retrieve the source code from within a function;
+* practice writing your own functions.
+## Time Duration 
+Expected Time: 10 minutes 
+
+Actual Time: 20 minutes 
+
+## Procedure: 
+### Activity 1
+* Read the help page about seq()
+* Use seq() to generate a sequence of integers from -5 to 3. Pass arguments in default order, don't use argument names.
+* Use seq() to generate a sequence of numbers from -2 to 2 in intervals of 1/3. This time, use argument names.
+* Use seq() to generate a sequence of 30 numbers between 1 and 100. Pass the arguments in the following order: length.out, to, from.
+### Activity 2
+* Write a function countDown() so that you can start the countdown call from any number.
+### Activity 3 
+Explore the below code:
+```
+myLifeDays <- function(birthday) {
+  if (missing(birthday)) {
+    print ("Enter your birthday as a string in \"YYYY-MM-DD\" format.")
+    return()
+  }
+  bd <- strptime(birthday, "%Y-%m-%d") # convert string to time
+  now <- format(Sys.time(), "%Y-%m-%d") # convert "now" to time
+  diff <- round(as.numeric(difftime(now, bd, unit="days")))
+  print(sprintf("This date was %d days ago.", diff))
+}
+```
+## Results 
+### Activity 1
+Via the help page of `seq()`, the definition is as follows:
+
+  Generate regular sequences. seq is a standard generic with a default method. seq.int is a primitive which can be much faster but has a few 
+  restrictions. seq_along and seq_len are very fast primitives for two common cases.
+
+Use seq() to generate a sequence of integers from -5 to 3.
+```
+> seq(-5,3)
+[1] -5 -4 -3 -2 -1  0  1  2  3
+```
+Use seq() to generate a sequence of numbers from -2 to 2 in intervals of 1/3. This time, use argument names.
+```
+> seq(from=-2, to=2, by=1/3)
+ [1] -2.0000000 -1.6666667 -1.3333333 -1.0000000 -0.6666667 -0.3333333  0.0000000  0.3333333
+ [9]  0.6666667  1.0000000  1.3333333  1.6666667  2.0000000
+```
+Use seq() to generate a sequence of 30 numbers between 1 and 100. Pass the arguments in the following order: length.out, to, from.
+```
+> seq(from=1,to=100,length.out = 30)
+ [1]   1.000000   4.413793   7.827586  11.241379  14.655172  18.068966  21.482759  24.896552
+ [9]  28.310345  31.724138  35.137931  38.551724  41.965517  45.379310  48.793103  52.206897
+[17]  55.620690  59.034483  62.448276  65.862069  69.275862  72.689655  76.103448  79.517241
+[25]  82.931034  86.344828  89.758621  93.172414  96.586207 100.000000
+```
+### Activity 2
+The function `countdown(integer)` is as follows:
+```
+countdown <- function(integer) {
+  counts <- as.character(integer)
+  temp <- integer - 1
+  while (temp > 0) {
+    counts <- c(counts,temp)
+    temp <- temp - 1
+  }
+  counts <- c(counts, "Lift Off")
+  counts
+}
+> countdown(5)
+[1] "5"        "4"        "3"        "2"        "1"        "Lift Off"
+```
+### Activity 3
+The function 'myLifeDays`, when given a string representation of a date, transforms that string into a date format, retrieves the current date and determines the difference in days between the occurrence of the input date and the current date. 
+An example is as follows, with the current date being January 25th 2021:
+```
+> myLifeDays("1932-09-25")
+[1] "This date was 32264 days ago."
+```
+## Conclusions 
+This section taught how to interpret built-in functions, execute them and write your own functions. 
+
+# 1.11 R Plots 
+## Objective
+
+## Time Duration 
+
+## Procedure: 
+### Activity 1
+* Work through the plottingIntro.R script.
+## Results 
+### Activity 1
+the plottingIntro.R file had examples to reiterate the following concepts:
+* types of plots
+* Colour 
+* Lines 
+* Axes 
+* Layout 
+* Plot symbols and text 
+* Drawing on plots 
+* More graphics packages 
+
+Examples included: 
+```
+set.seed(12357)
+x <- rnorm(50)
+hist(x, breaks=5)
+# add a stripchart() of the actual values
+stripchart(x, pch="|", add=TRUE, col="red3", xlim=c(-3, 3), at=-0.5)
+```
+```
+( H <- hist(x, breaks=5) )
+```
+
+## Conclusions 
+
+This section introduced plots and how to create your own using various kinds of data 
+
 # References 
 
 1. Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Retrieved January 21, 2021, from 
