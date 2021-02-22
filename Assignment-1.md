@@ -16,7 +16,7 @@ I was able to successfully pick an expression dataset and analyze for Assignment
 
 [Assignment 1 html notebook](https://github.com/bcb420-2021/Emily_So/blob/main/Assignment-1.html)
 
-###Activity 2
+### Activity 2
 
 My thoughts about the Assignment and any information that did not make it into the paper
 * The structure of this dataset made many of the processes outlined in the Assignment redundant and I found the metadata was already prepared for further analysis. It had already been normalized through FPKM and I wasn't able to see as drastic of a difference from raw to normalized data.
