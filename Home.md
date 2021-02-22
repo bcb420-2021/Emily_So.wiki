@@ -42,6 +42,7 @@ email: emily.so@mail.utoronto.ca
 [Insights](https://github.com/bcb420-2021/Emily_So/wiki/insights)
 
 ### Assignments 
-[Assignment 1](https://github.com/bcb420-2021/Emily_So/blob/main/Assignment-1.html)
+
+[Assignment 1](https://github.com/bcb420-2021/Emily_So/wiki/Assignment-1)
 
 [[Category:BCB420_2021]]
