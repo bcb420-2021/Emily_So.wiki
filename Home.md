@@ -35,7 +35,7 @@ email: emily.so@mail.utoronto.ca
 [R Basics ](https://github.com/bcb420-2021/Emily_So/wiki/R-Refresher)
 ### Course Journal
 
-[BCB420 Journal](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
+[BCB420 Journal: Setting up and Plagiarism](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
 
 ### Insights
 
