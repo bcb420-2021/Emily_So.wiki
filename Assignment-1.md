@@ -1,5 +1,5 @@
-# Title
-Reflection on Assignment 1
+# Assignment 1
+
 ## Objective
 Reflect on completing Assignment 1, detailing information that might not have been outlined in the notebook.
 ## Time Duration 
