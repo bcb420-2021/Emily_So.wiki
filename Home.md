@@ -15,6 +15,8 @@ This is the wiki of Emily So, to keep journal entries.
 
 > Insights
 
+> Assignment 1
+
 
 ### User Information
 
@@ -38,5 +40,8 @@ email: emily.so@mail.utoronto.ca
 ### Insights
 
 [Insights](https://github.com/bcb420-2021/Emily_So/wiki/insights)
+
+### Assignments 
+[Assignment 1](https://github.com/bcb420-2021/Emily_So/blob/main/Assignment-1.html)
 
 [[Category:BCB420_2021]]
