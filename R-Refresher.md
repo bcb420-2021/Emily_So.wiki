@@ -44,7 +44,7 @@ Actual time: 30 minutes
 ## Results 
 ### Activity 1
 1. R was previously downloaded on my local machine, and up-to-date (4.0.3)
-###Activity 2
+### Activity 2
 2. Upon opening RStudio in the home directory and running the command `getwd()` in the console pane, the following was returned:
  
 `` /Users/emilyso`` 
