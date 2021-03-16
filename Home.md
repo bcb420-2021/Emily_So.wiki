@@ -15,7 +15,7 @@ This is the wiki of Emily So, to keep journal entries.
 
 > Insights
 
-> Assignment 1
+> Assignments
 > Homework 
 
 ### User Information
@@ -44,6 +44,7 @@ email: emily.so@mail.utoronto.ca
 ### Assignments 
 
 [Assignment 1](https://github.com/bcb420-2021/Emily_So/wiki/Assignment-1)
+[Assignment 2](https://github.com/bcb420-2021/Emily_So/wiki/Assignment-2)
 
 ### Homework 
 
