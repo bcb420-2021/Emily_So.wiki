@@ -33,10 +33,11 @@ A GSEA was successfully performed with the web server GenePattern<sup>1</sup>.
   * gene set permutation 
     * This method is useful in this case as there are  too few samples to do phenotype permutations.
 * What is the top gene set returned for the Mesenchymal sub type?
-  * The top gene set is "HALLMARK EPITHELIAL MESENCHYMAL TRANSITION"
+  * The top gene set is _"HALLMARK EPITHELIAL MESENCHYMAL TRANSITION"_
  What is the top gene set returned for the Immunoreactive subtype?
-  * The top gene set is "HALLMARK INTERFERON ALPHA RESPONSE"
-* HALLMARK EPITHELIAL MESENCHYMAL TRANSITION
+  * The top gene set is _"HALLMARK INTERFERON ALPHA RESPONSE"_
+### Top genesets 
+* **HALLMARK EPITHELIAL MESENCHYMAL TRANSITION**
   * What is its pvalue, ES, NES and FDR associated with it.
     * p-value: 0.0
     * ES: 0.8635254
@@ -46,7 +47,7 @@ A GSEA was successfully performed with the web server GenePattern<sup>1</sup>.
     * There are 145 genes in this geneset's leading edge.
 * What is the top gene associated with this geneset?
     * The top gene is FBN1: fibrillin 1 
-* HALLMARK INTERFERON ALPHA RESPONSE
+* **HALLMARK INTERFERON ALPHA RESPONSE**
   * What is its pvalue, ES, NES and FDR associated with it.
     * pvalue: 0.0
     * ES: -0.85694104
