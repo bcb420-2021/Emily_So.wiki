@@ -53,5 +53,6 @@ email: emily.so@mail.utoronto.ca
 
 [Homework 2: March 9th 2021](https://github.com/bcb420-2021/Emily_So/wiki/Homework-March-9th)
 
+[Homework 3: March 23rd 2021](https://github.com/bcb420-2021/Emily_So/wiki/Homework-3)
 
 [[Category:BCB420_2021]]
