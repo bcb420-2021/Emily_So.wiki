@@ -14,7 +14,7 @@ Outline any accessory information or thoughts that were not outlined in html not
 ### Activity 1
 I was able to successfully perform differential expression and over-representation analysis on the chosen dataset. The link is the following:
 
-[Assignment 2 html notebook](https://github.com/bcb420-2021/Emily_So/blob/main/Assignment-2.html)
+[Assignment 2 html notebook](https://github.com/bcb420-2021/Emily_So/blob/main/Assignment-3.html)
 
 ### Activity 2
 
