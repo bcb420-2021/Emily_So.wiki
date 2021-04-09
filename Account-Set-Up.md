@@ -1,4 +1,4 @@
-# Account Set Up 
+# Journal Entry 1: Account Set Up 
 ## Objective 
 To Correctly Install Docker and set up image/container on local machine 
 ## Time Duration
