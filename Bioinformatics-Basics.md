@@ -79,3 +79,8 @@ All tasks were completed in the section
 ## Conclusions
 
 The Bioinformatics Basics section was read, and important notes were highlighted. 
+
+# References 
+
+1. Main author: Boris Steipe; Modified: Ruth Isserlin. (n.d.). BCB420 - Computational System Biology. Retrieved January 21, 2021, from 
+https://bcb420-2021.github.io/R_basics/
