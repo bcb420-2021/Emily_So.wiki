@@ -11,7 +11,7 @@ This is the wiki of Emily So, to keep journal entries.
 
 > > Bioinformatics Basics
 
-> Miscellaneous Journal Entries 
+> Mandatory Tasks: Journal Entries 
 
 > Insights
 
@@ -37,11 +37,11 @@ email: emily.so@mail.utoronto.ca
 
 [Bioinformatics Basics ](https://github.com/bcb420-2021/Emily_So/wiki/Bioinformatics-Basics)
 
-### Course Journal
+### Mandatory Tasks: Journal Entries
 
-[Account Set Up](https://github.com/bcb420-2021/Emily_So/wiki/Account-Set-Up)
+[Journal Entry 1: Account Set Up](https://github.com/bcb420-2021/Emily_So/wiki/Account-Set-Up)
 
-
+[Journal Entry 2: Plagiarism](https://github.com/bcb420-2021/Emily_So/wiki/Plagiarism)
 
 ### Insights
 
