@@ -6,8 +6,7 @@ This is the wiki of Emily So, to keep journal entries.
 
 > Tasks for General course and R Refreshers
 
-> > Basic Course Prep 
-
+> > Basic Course Prep Tasks
 > > R Basics 
 
 > > Bioinformatics Basics
@@ -31,7 +30,7 @@ email: emily.so@mail.utoronto.ca
 
 ### Tasks for General Course and R Refreshers
 
-[Basic Course Prep ](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
+[Basic Course Prep Tasks](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
 
 [R Basics ](https://github.com/bcb420-2021/Emily_So/wiki/R-Refresher)
 
