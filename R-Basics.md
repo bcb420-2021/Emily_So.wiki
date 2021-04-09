@@ -1,3 +1,4 @@
+# General Course Prep and R Refresher: R Basics 
 > 1.1 Installing R
 
 > 1.2 Setting up to work with R
