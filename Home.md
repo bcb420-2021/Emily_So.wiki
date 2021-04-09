@@ -10,7 +10,8 @@ This is the wiki of Emily So, to keep journal entries.
 > > R Basics 
 
 > > Bioinformatics Basics
-> Course Journal 
+
+> Miscellaneous Journal Entries 
 
 > Insights
 
@@ -38,7 +39,9 @@ email: emily.so@mail.utoronto.ca
 
 ### Course Journal
 
-[BCB420 Journal: Setting up and Plagiarism](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
+[Account Set Up](https://github.com/bcb420-2021/Emily_So/wiki/Account-Set-Up)
+
+
 
 ### Insights
 
