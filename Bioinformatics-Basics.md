@@ -1,4 +1,4 @@
-# Bioinformatics Basics 
+# General Course Prep and R Refresher: Bioinformatics Basics 
 
 ## Objective
 
