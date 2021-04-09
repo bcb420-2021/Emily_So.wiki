@@ -34,6 +34,9 @@ email: emily.so@mail.utoronto.ca
 [Basic Course Prep ](https://github.com/bcb420-2021/Emily_So/wiki/Basic-Course-Prep-Tasks)
 
 [R Basics ](https://github.com/bcb420-2021/Emily_So/wiki/R-Refresher)
+
+[Bioinformatics Basics ](https://github.com/bcb420-2021/Emily_So/wiki/Bioinformatics-Basics)
+
 ### Course Journal
 
 [BCB420 Journal: Setting up and Plagiarism](https://github.com/bcb420-2021/Emily_So/wiki/BCB420-Journal)
