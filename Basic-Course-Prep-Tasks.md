@@ -1,3 +1,4 @@
+# General Course Prep and R Refresher: Basic Course Prep 
 This the documented progress and tasks from the BCB420 Textbook<sup>1<sup>
 
 # 1.1: Experimenting with Wiki Syntax
