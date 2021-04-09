@@ -78,4 +78,4 @@ All tasks were completed in the section
 * Volcano plots can be used to determine which genes are "differentially expressed"
 ## Conclusions
 
-The Bioinformatics###  Basics section was read, and important notes were highlighted. 
+The Bioinformatics Basics section was read, and important notes were highlighted. 
